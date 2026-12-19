@@ -1,0 +1,9 @@
+{
+ "version": "0.3.0",
+ "min_base": "0.3.0",
+ "notes": "DayDesk 와 같은 디자인(밝게/어둡게), 창을 4개까지 나누기, 자동 업데이트",
+ "file": "FolderDesk-0.3.0.zip",
+ "sha256": "2c0469fca83978c27b122a56cd5444f436af5640e7fa5e1fb2b2f9d9e918aad4",
+ "sig": "NsOqaPk7oARU0mpmT+/gW/gvodwjWaFCXL1WHBvhKeedkrK4DeYlnf04cpVL1IvJPc/gIevdiPFJ53U9usJ7CA==",
+ "download_url": "https://github.com/lemonhcps-wq/FolderDesk-updates/releases/latest"
+}
