@@ -1,9 +1,9 @@
 {
- "version": "0.3.1",
+ "version": "0.3.2",
  "min_base": "0.3.0",
- "notes": "정리 규칙 예시 21가지 추가, 한 파일에 규칙이 겹치면 위의 규칙만 따름",
- "file": "FolderDesk-0.3.1.zip",
- "sha256": "abf3ce46d7cf6b17c5f8d4e59e1e31bf6a588fddd052fc581204209185c906ff",
- "sig": "O0FWGgaT7AaxKXYG7ohg8ItQQ/1cGk3pV3fOzfyFidUng5OpfOdct7vJCZ3JRtNmxopglduKTGPruI7hrcgsAg==",
+ "notes": "사용 설명서 추가 (도구 모음 오른쪽 끝, F1)",
+ "file": "FolderDesk-0.3.2.zip",
+ "sha256": "e22aa246b44216e83f207c3bf91cab454ce9d16935f6a43a3dc289fc721d73ec",
+ "sig": "n+REKXoLPdRefRsMEXXnc+9hErAiUUPBtPj6f6cRjK3ISf3V0iXEglBX5OM54tpPZ8XAN0Xt9SffnsJjCnbDDA==",
  "download_url": "https://github.com/lemonhcps-wq/FolderDesk-updates/releases/latest"
 }
