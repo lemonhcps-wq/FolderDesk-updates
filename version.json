@@ -1,9 +1,9 @@
 {
- "version": "0.3.2",
+ "version": "0.4.0",
  "min_base": "0.3.0",
- "notes": "사용 설명서 추가 (도구 모음 오른쪽 끝, F1)",
- "file": "FolderDesk-0.3.2.zip",
- "sha256": "e22aa246b44216e83f207c3bf91cab454ce9d16935f6a43a3dc289fc721d73ec",
- "sig": "n+REKXoLPdRefRsMEXXnc+9hErAiUUPBtPj6f6cRjK3ISf3V0iXEglBX5OM54tpPZ8XAN0Xt9SffnsJjCnbDDA==",
+ "notes": "미리보기, 작업 묶음, 빠른 이동(Ctrl+P), 꼬리표·메모, 폴더 크기, 두 폴더 비교, zip 압축·풀기, 규칙 자동 실행",
+ "file": "FolderDesk-0.4.0.zip",
+ "sha256": "a0f4097e36963d824260014e99e7ad000945daf7e4bf450040333abdbf0815d0",
+ "sig": "nuRVtBR7HfWECMUYS4Upf14wQfXDXbmepfeDDBwzbX2teX2qKQZNDyq6HCTlTmsoFHngJjDL+u3NWOlmOaoEDA==",
  "download_url": "https://github.com/lemonhcps-wq/FolderDesk-updates/releases/latest"
 }
