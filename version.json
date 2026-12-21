@@ -1,9 +1,9 @@
 {
- "version": "0.4.0",
+ "version": "0.4.1",
  "min_base": "0.3.0",
- "notes": "미리보기, 작업 묶음, 빠른 이동(Ctrl+P), 꼬리표·메모, 폴더 크기, 두 폴더 비교, zip 압축·풀기, 규칙 자동 실행",
- "file": "FolderDesk-0.4.0.zip",
- "sha256": "a0f4097e36963d824260014e99e7ad000945daf7e4bf450040333abdbf0815d0",
- "sig": "nuRVtBR7HfWECMUYS4Upf14wQfXDXbmepfeDDBwzbX2teX2qKQZNDyq6HCTlTmsoFHngJjDL+u3NWOlmOaoEDA==",
+ "notes": "지금 선택한 창을 테두리와 탭 색으로 표시, 탭 줄·주소 칸을 눌러도 그 창이 선택됨",
+ "file": "FolderDesk-0.4.1.zip",
+ "sha256": "5db62b60d4268525a40060809248f9b82628832303e1f3f17f72c415edb9aa86",
+ "sig": "Ig9EYTzio8EmRRI3aqwRFoxp/p1MSklbX4SFOtHqXVi5KDHYaqkakkwxAOAVNeQW6grNJzDwQAHYa53OP3FjAg==",
  "download_url": "https://github.com/lemonhcps-wq/FolderDesk-updates/releases/latest"
 }
