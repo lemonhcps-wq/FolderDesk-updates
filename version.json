@@ -1,9 +1,9 @@
 {
- "version": "0.4.1",
+ "version": "0.4.2",
  "min_base": "0.3.0",
- "notes": "지금 선택한 창을 테두리와 탭 색으로 표시, 탭 줄·주소 칸을 눌러도 그 창이 선택됨",
- "file": "FolderDesk-0.4.1.zip",
- "sha256": "5db62b60d4268525a40060809248f9b82628832303e1f3f17f72c415edb9aa86",
- "sig": "Ig9EYTzio8EmRRI3aqwRFoxp/p1MSklbX4SFOtHqXVi5KDHYaqkakkwxAOAVNeQW6grNJzDwQAHYa53OP3FjAg==",
+ "notes": "글자 크기 조정 (더 보기 메뉴, Ctrl++ / Ctrl+- / Ctrl+0), 지금 선택한 창을 테두리와 탭 색으로 표시",
+ "file": "FolderDesk-0.4.2.zip",
+ "sha256": "e6dfa584c9eb97a2f0c0c113e4191d18876608830e48030ce7bdbebe351db5e4",
+ "sig": "TgYczM7eohypyaMiA+HOH3fLuKgxvkT61CLHCBd2avjX8VsH3ZR34Nd8i9WxXuVd/aCi+zizEl2BdgRDfwt/Aw==",
  "download_url": "https://github.com/lemonhcps-wq/FolderDesk-updates/releases/latest"
 }
